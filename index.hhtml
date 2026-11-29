@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智慧社区产品原型</title>
+<style>
+* {box-sizing:border-box;}
+body {
+  font-family:"Microsoft YaHei",sans-serif;
+  background:#f4f7fc;
+  color:#20334d;
+  max-width:1000px;
+  margin:80px auto;
+  padding:24px;
+}
+header {text-align:center;margin-bottom:48px;}
+header p {color:#8090a5;}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:24px;
+}
+.card {
+  background:white;
+  padding:32px;
+  border-radius:12px;
+  box-shadow:0 6px 24px #20334d0d;
+}
+.card p {color:#8090a5;line-height:1.8;}
+a {
+  display:block;
+  background:#397bf0;
+  color:white;
+  text-align:center;
+  padding:12px;
+  border-radius:6px;
+  text-decoration:none;
+  margin-top:24px;
+}
+a:hover {background:#2463d6;}
+footer {
+  text-align:center;
+  color:#98a4b5;
+  margin-top:48px;
+  font-size:13px;
+}
+</style>
+</head>
+<body>
+<header>
+  <p>SMART COMMUNITY</p>
+  <h1>智慧社区产品原型</h1>
+  <p>AI 智能运营与综合业务管理</p>
+</header>
+<div class="cards">
+  <div class="card">
+    <h2>云帆智慧社区</h2>
+    <p>AI 视频预警、智慧物联、运营数据看板与风险处置。</p>
+    <a href="./云帆智慧社区.html">体验原型 →</a>
+  </div>
+  <div class="card">
+    <h2>智慧社区管理平台</h2>
+    <p>社区基础档案、物业服务、权限管理与业务流程。</p>
+    <a href="./智慧社区管理平台.html">体验原型 →</a>
+  </div>
+</div>
+<footer>智慧社区产品交互原型 · Portfolio Demo</footer>
+</body>
+</html>
